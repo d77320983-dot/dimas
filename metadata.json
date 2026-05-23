@@ -1,0 +1,8 @@
+{
+  "name": "Offline Translator",
+  "description": "Translate text and recognize text from camera images entirely offline.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
